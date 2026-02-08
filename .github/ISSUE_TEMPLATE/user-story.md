@@ -7,17 +7,18 @@ assignees: ''
 
 ---
 
-**As a** [role]  
- **I need** [function]  
- **So that** [benefit]  
+**As a** system administrator
+ **I need** the ability to create a product in the catalog
+ **So that** a product can be added to the catalog  
    
  ### Details and Assumptions
- * [document what you know]
+ * The administrator can get in contact with the stakeholder and product owner to fully know the specifications of which products should be created. No major issues should be expected on that end.
+ 
    
  ### Acceptance Criteria  
    
  ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
+ Given I have created a product in the catalog
+ When I refresh the catalog
+ Then the product I created will be found inside the catalog
  ```
